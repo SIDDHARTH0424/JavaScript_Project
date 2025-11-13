@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!-- Practical 1: Semantic layout extended to secondary page -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thrive Circle Programs</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="programs">
+    <header>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="programs.html" aria-current="page">Programs</a>
+        <a href="planner.html">Wellness Planner</a>
+        <a href="resources.html">Redirect Resources</a>
+        <button id="theme-toggle" type="button">Switch Theme</button>
+      </nav>
+      <h1>
+        Thrive Circle
+        <span class="heading-accent">Signature Programs &amp; Pop-ups</span>
+      </h1>
+      <p>
+        From sunrise rituals to twilight wind-downs, discover curated pathways you can weave into your
+        lifestyle.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Immersive Journeys</h2>
+        <p>
+          <!-- Practical 2: Text emphasis and inline styles -->
+          Each experience balances <strong>movement</strong>, <em>stillness</em>, and reflective dialogue. Choose
+          the rhythm that syncs with your current season.
+        </p>
+        <div class="grid grid-3">
+          <article>
+            <h3>Pulse | 15 minutes</h3>
+            <p>Desk-friendly energisers designed for lunch breaks and between-meeting resets.</p>
+          </article>
+          <article>
+            <h3>Flow | 45 minutes</h3>
+            <p>Full-body mobility sequences fused with breath-work and micro-journaling.</p>
+          </article>
+          <article>
+            <h3>Still | 25 minutes</h3>
+            <p>Guided Yoga Nidra, binaural soundscapes, and restorative breath ladders.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>This Month&apos;s Pop-up Calendar</h2>
+        <!-- Practical 4: Structured data table -->
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Session</th>
+              <th>Focus</th>
+              <th>Time</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Moonlit Reset</td>
+              <td>Intentional journaling &amp; slow-flow stretching</td>
+              <td>8:00 PM</td>
+              <td>Studio Nebula</td>
+            </tr>
+            <tr>
+              <td>Lunchtime Power Pulse</td>
+              <td>Dynamic core activation with energising playlists</td>
+              <td>12:30 PM</td>
+              <td>Skyline Terrace</td>
+            </tr>
+            <tr>
+              <td>Weekend Deep Dive</td>
+              <td>Somatic release, cacao ritual, and community circle</td>
+              <td>10:00 AM</td>
+              <td>Gather House</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>Start Simple with Micro-habits</h2>
+        <ol>
+          <li>Anchor your day with a single mindful inhale-exhale cycle before opening your inbox.</li>
+          <li>Schedule 90-second stretch breaks at the top of each hour.</li>
+          <li>Close each day with a gratitude snapshot and hydration check-in.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>What You&apos;ll Need</h2>
+        <ul>
+          <li>Lightweight resistance band or scarf</li>
+          <li>Reusable water bottle with citrus slices</li>
+          <li>Headphones for immersive sound journeys</li>
+          <li>Notebook or digital journaling app</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Session Bundle Estimator</h2>
+        <p>
+          <!-- Practical 5: Arrays, loops, and conditional calculations -->
+          Quickly estimate weekly and monthly investments for your favourite experiences.
+        </p>
+        <form id="bundle-form">
+          <label>
+            <input type="checkbox" name="session" value="pulse" data-price="9" />
+            Pulse Micro-break &mdash; Rs 9 per week
+          </label>
+          <label>
+            <input type="checkbox" name="session" value="flow" data-price="18" />
+            Flow Mobility Series &mdash; Rs 18 per week
+          </label>
+          <label>
+            <input type="checkbox" name="session" value="still" data-price="12" />
+            Still Restorative Ritual &mdash; Rs 12 per week
+          </label>
+          <label>
+            Weeks to plan
+            <input type="number" id="bundle-weeks" name="weeks" min="1" max="12" value="4" />
+          </label>
+          <button type="submit">Estimate Programme Cost</button>
+        </form>
+        <p id="bundle-output">Select at least one experience to see the estimate.</p>
+      </section>
+
+      <section class="card">
+        <h2>Community Progress Snapshot</h2>
+        <p>
+          <!-- Practical 10: JSON fetch and rendering -->
+          Latest cohort highlights load below using the Fetch API. Marks above 90 glow softly to celebrate
+          milestones.
+        </p>
+        <table class="data-table" id="cohort-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Focus Area</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p class="theme-note" id="cohort-message">Fetching community stories...</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Questions? Email hello@thrivecircle.io &mdash; we love collaborating with communities.</p>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+    <noscript class="noscript-warning">Enable JavaScript to explore estimator and community insights.</noscript>
+  </body>
+</html>
+

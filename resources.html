@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- Practical 1: Additional semantic page structure with navigation -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thrive Circle Redirect Resources</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="resources">
+    <header>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="planner.html">Wellness Planner</a>
+        <a href="resources.html" aria-current="page">Redirect Resources</a>
+        <button id="theme-toggle" type="button">Switch Theme</button>
+      </nav>
+      <h1>
+        Thrive Circle
+        <span class="heading-accent">Redirect Resource Hub</span>
+      </h1>
+      <p>
+        <!-- Practical 2: Text emphasis -->
+        Explore reload-aware pages that automatically guide you to curated wellbeing content.
+        <strong>Reload to travel.</strong>
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Reload Redirect Behaviour</h2>
+        <p id="resource-message">
+          When you reload this page, you&apos;ll be redirected to our community micro-site for deeper dives.
+        </p>
+        <p>
+          Prefer to jump now?
+          <a class="cta" href="community.html">Visit the Community Page</a>
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>How It Works</h2>
+        <ul>
+          <li>We detect whether the page load event came from a refresh request.</li>
+          <li>If yes, JavaScript seamlessly navigates you to the paired resource.</li>
+          <li>No refresh? Enjoy the description and click through when ready.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Color Presence Challenge</h2>
+        <p>
+          <!-- Practical 7: Event-driven color guessing game -->
+          Match the hex code using your intuition. Each round shuffles new calming shades.
+        </p>
+        <div class="color-playground">
+          <p class="color-target">Find: <span id="color-target">#000000</span></p>
+          <div class="color-grid" id="color-grid"></div>
+          <button id="color-new" type="button">New Colours</button>
+          <p id="color-message"></p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Wellness Logic Lab</h2>
+        <p>
+          <!-- Practical 4: Functions, closures, error handling -->
+          Test calorie comparisons, reversed steps, and palindromic mantras without leaving the page.
+        </p>
+        <div class="logic-lab">
+          <label>Breakfast calories</label>
+          <input type="number" id="logic-breakfast" placeholder="e.g. 320" />
+          <label>Lunch calories</label>
+          <input type="number" id="logic-lunch" placeholder="e.g. 540" />
+          <label>Manual step count</label>
+          <input type="number" id="logic-steps" placeholder="e.g. 12345" />
+          <label>Mantra or note</label>
+          <textarea id="logic-note" rows="2" placeholder="Type a quick mantra"></textarea>
+          <label>Locker PIN</label>
+          <input type="password" id="logic-pin" placeholder="e.g. 9999" />
+          <button id="logic-run" type="button">Run Fitness Checks</button>
+          <div class="logic-results" id="logic-results">
+            Enter your data and tap &ldquo;Run Fitness Checks&rdquo; to review the outputs.
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Memory Playground</h2>
+        <p>
+          <!-- Practical 9: Storage APIs -->
+          Save mentoring notes to localStorage or sessionStorage and watch the refresh counter climb.
+        </p>
+        <label for="memory-name">Note title</label>
+        <input id="memory-name" type="text" placeholder="e.g. Breathwork tip" />
+        <div class="grid grid-2">
+          <button id="memory-save-local" type="button">Save Local</button>
+          <button id="memory-save-session" type="button">Save Session</button>
+        </div>
+        <div class="grid grid-2">
+          <button id="memory-load" type="button">Load</button>
+          <button id="memory-clear" type="button">Clear</button>
+        </div>
+        <p id="memory-output">Storage feedback appears here.</p>
+        <p class="theme-note">Page reload count this session: <span id="memory-refresh">0</span></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Reload this page to preview an automatic redirect in action.</p>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+    <noscript class="noscript-warning">Enable JavaScript to enjoy the games and storage playground.</noscript>
+  </body>
+</html>
+

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- Practical 1: Consistent semantic structure across pages -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thrive Circle Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="planner">
+    <header>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="planner.html" aria-current="page">Wellness Planner</a>
+        <a href="resources.html">Redirect Resources</a>
+        <button id="theme-toggle" type="button">Switch Theme</button>
+      </nav>
+      <h1>
+        Thrive Circle
+        <span class="heading-accent">Design Your Next Ritual</span>
+      </h1>
+      <p>
+        <!-- Practical 2: Emphasis and inline semantics -->
+        Transform your routines with intentional choices that align with how you want to <strong>feel</strong>.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Personalised Session Builder</h2>
+        <!-- Practical 5: HTML form controls -->
+        <form id="plan-form">
+          <label for="participant-name">Your Name</label>
+          <input id="participant-name" name="participant-name" type="text" placeholder="Alex Rivera" required />
+
+          <label for="wellness-focus">Primary Focus</label>
+          <select id="wellness-focus" name="wellness-focus" required>
+            <option value="">Choose the intention</option>
+            <option value="Grounding breath-work">Grounding breath-work</option>
+            <option value="Mobility flow">Mobility flow</option>
+            <option value="Mindful journaling">Mindful journaling</option>
+            <option value="Creative recharge">Creative recharge</option>
+          </select>
+
+          <label>Intensity Preference</label>
+          <div>
+            <label>
+              <input type="radio" name="intensity" value="Gentle" required />
+              Gentle
+            </label>
+            <label>
+              <input type="radio" name="intensity" value="Dynamic" />
+              Dynamic
+            </label>
+            <label>
+              <input type="radio" name="intensity" value="Energising" />
+              Energising
+            </label>
+          </div>
+
+          <label for="notes">Notes or Affirmations</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Add supportive mantras, music, or reminders"></textarea>
+
+          <button type="submit">Save Wellness Plan</button>
+        </form>
+      </section>
+
+      <section class="card summary">
+        <h2>Plan Summary</h2>
+        <div id="plan-summary">
+          Start by filling out the form to see a snapshot of your personalised routine.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Recent Plans</h2>
+        <p>
+          <!-- Practical 8 & 9: JavaScript will render recent plans list -->
+          Your latest wellness blueprints appear here for quick reference.
+        </p>
+        <ul id="saved-plans"></ul>
+        <button id="clear-plans" type="button">Clear Saved Plans</button>
+      </section>
+
+      <section class="card">
+        <h2>Deep Work Focus Timer</h2>
+        <p>
+          <!-- Practical 10 & 11: Timer and module interaction -->
+          Use the focus timer to commit to a 25-minute Pomodoro and reset with mindful breathing.
+        </p>
+        <button id="start-focus" type="button">Start 25 Minute Focus Sprint</button>
+        <p id="focus-countdown" aria-live="polite">25:00</p>
+      </section>
+
+      <section class="card">
+        <h2>Reflection Analyzer</h2>
+        <p>
+          <!-- Practical 6: String utilities and text parsing -->
+          Paste a journaling snippet to check word count, positive tone, and hashtags to share with your circle.
+        </p>
+        <textarea id="reflection-text" rows="4" placeholder="Today I felt..."></textarea>
+        <button id="analyze-reflection" type="button">Analyze Reflection</button>
+        <ul id="reflection-output">
+          <li>Words: <span data-metric="words">0</span></li>
+          <li>Vowels: <span data-metric="vowels">0</span></li>
+          <li>Hashtags: <span data-metric="hashtags">None yet</span></li>
+          <li>Email Mention: <span data-metric="email">Not detected</span></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Squad Grade Evaluator</h2>
+        <p>
+          <!-- Practical 3: Loops, validation, and conditional grading -->
+          Track three teammates, score their focus, and spot the current topper.
+        </p>
+        <form id="grade-form">
+          <div class="grid grid-3" id="grade-grid"></div>
+          <button type="submit">Evaluate Squad</button>
+        </form>
+        <div id="grade-results"></div>
+        <p class="theme-note" id="grade-note">Enter marks between 0 and 100 for each focus area.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Need support? Schedule a clarity chat with our facilitators.</p>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+    <noscript class="noscript-warning">JavaScript powers the planner features. Enable it to save plans and run analyses.</noscript>
+  </body>
+</html>
+

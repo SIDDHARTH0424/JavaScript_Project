@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- Practical 1: Basic HTML document structure and semantic layout -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thrive Circle | Integrated Wellness Hub</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header>
+      <nav aria-label="Primary navigation">
+        <!-- Practical 3: Hyperlinks connecting multiple pages -->
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="planner.html">Wellness Planner</a>
+        <a href="resources.html">Redirect Resources</a>
+        <button id="theme-toggle" type="button">Switch Theme</button>
+      </nav>
+      <h1>
+        Thrive Circle
+        <span class="heading-accent">Integrated Wellness Hub</span>
+      </h1>
+      <p id="welcome-message"></p>
+      <p>
+        <!-- Practical 2: Text formatting and emphasis -->
+        A <strong>holistic wellbeing collective</strong> that blends movement, mindfulness, and
+        nourishing micro-habits for busy change-makers.
+      </p>
+      <a class="cta" href="planner.html">Craft Your Personal Plan</a>
+      <figure>
+        <!-- Practical 3: Embedded media with alternative text -->
+        <img class="hero-image" src="assets/images/wellness.svg" alt="Wellness journey illustration" />
+        <figcaption>Curated rituals that meet you exactly where you are.</figcaption>
+      </figure>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Your Daily Anchor</h2>
+        <p id="daily-affirmation" class="sticky-note">
+          Mindful encouragement appears here every few seconds.
+        </p>
+      </section>
+
+      <section class="grid grid-3" id="highlight-grid" aria-label="Signature focus areas">
+        <!-- Practical 9: Cards injected via JavaScript -->
+      </section>
+
+      <section class="card">
+        <h2>Benefits You Can Feel</h2>
+        <ul class="benefits-list">
+          <li>Move from autopilot to intentional living with <em>micro-habit stacking</em>.</li>
+          <li>Access studio-quality experiences without leaving your workspace.</li>
+          <li>Receive nudges that adapt based on your season of life.</li>
+          <li>Find community accountability with monthly challenge circles.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Weekly Rhythm Snapshot</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Monday | Momentum</h3>
+            <p>Clarity mapping, body scan meditation, and setting the intention posture.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>Wednesday | Flow</h3>
+            <p>Desk mobility and energy resets keep your ideas humming.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>Friday | Integration</h3>
+            <p>Reflective journaling, gratitude circles, and celebratory stretch-outs.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Thrive Circle Collective. Crafted with care for lifelong learners.</p>
+      <p id="visit-count"></p>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+    <noscript class="noscript-warning">JavaScript keeps Thrive Circle interactive. Please enable it to experience all activities.</noscript>
+  </body>
+</html>
+
